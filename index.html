@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Camp walkthrough</title><style>
+html,body{margin:0;height:100%;background:#1c211c;overflow:hidden;font:16px/1.45 system-ui,sans-serif;color:#f5f1e6;overscroll-behavior:none}
+canvas{display:block;touch-action:none}#status{position:fixed;left:16px;top:16px;text-shadow:0 1px 3px #000}
+#help{position:fixed;left:16px;bottom:16px;max-width:22rem;padding:10px 14px;background:#1c211ccc;border-radius:8px;margin:0}
+#pad,#next{position:fixed;z-index:1;bottom:calc(24px + env(safe-area-inset-bottom));user-select:none;-webkit-user-select:none;touch-action:none}
+#pad{display:none;left:calc(24px + env(safe-area-inset-left));width:120px;height:120px;border-radius:50%;background:#1c211c80;border:2px solid #f5f1e699;box-sizing:border-box}
+#knob{position:absolute;left:34px;top:34px;width:48px;height:48px;border-radius:50%;background:#f5f1e6cc;pointer-events:none}
+#next{right:calc(24px + env(safe-area-inset-right));min-height:48px;padding:0 18px;border:0;border-radius:24px;background:#f5f1e6;color:#1c211c;font:inherit;touch-action:manipulation;cursor:pointer}
+#next:focus-visible{outline:3px solid #ffb84d;outline-offset:2px}
+.phone #pad{display:block}.phone #help{bottom:auto;top:48px;right:16px}.phone .key,body:not(.phone) .touch{display:none}
+.moved #help{display:none}.vr #help,.vr #status,.vr #pad,.vr #next{display:none}
+</style></head><body><div id="status" role="status">Loading</div>
+<p id="help"><span class="key">Drag to look, W A S D to walk, number keys to jump between spots.</span><span class="touch">Drag to look. Use the circle to walk.</span></p>
+<div id="pad" aria-hidden="true"><div id="knob"></div></div><button id="next" type="button">Next spot</button>
+<script type="module" src="app.js"></script></body></html>
